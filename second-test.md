@@ -1,0 +1,1 @@
+this page should be the destination from the link on the first page
